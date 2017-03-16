@@ -50,3 +50,7 @@ update| Fires during the animation
 	borderWidth: 1
 }
 ```
+
+## Issue
+
+If you scale your view bigger and you have some jagged lines you need to add `disableHardwareAcceleration:true` to your tss file. Performance will be slower in most cases but quality is better
