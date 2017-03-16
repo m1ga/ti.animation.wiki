@@ -18,7 +18,15 @@ loop|boolean|Get/set if the animation should loop
 speed|float|Get/set the speed of the animation
 duration|float|Get/set the duration of the animation
 isPlaying|boolean|Get the animation status
-assetFolder (creation only)|String|If your animation contains images put the folder inside the assetFolder (e.g. `images/` and put the image files inside `app/assets/images/`)
+
+creation (tss) only:
+
+Name | Parameter | Info
+--- | --- | ---
+assetFolder|String|If your animation contains images put the folder inside the assetFolder (e.g. `images/` and put the image files inside `app/assets/images/`)
+file|String|JSON file. Files go into app/assets/ (Alloy)
+loop|boolean|loop the animation
+autoStart|boolean|automatically start the animation
 
 ## Events:
 Name |  Info
