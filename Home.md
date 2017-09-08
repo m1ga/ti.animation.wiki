@@ -7,3 +7,4 @@
 ### Lottie:
 * [ListView](https://github.com/m1ga/ti.animation/wiki/ListView-Example)
 * [Play animation states](https://github.com/m1ga/ti.animation/wiki/Lottie:-Play-animations-states)
+* [Full example](https://github.com/m1ga/ti.animation/wiki/Full-Example)
