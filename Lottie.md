@@ -4,11 +4,13 @@ _(Android only at the moment)_
 Name | Parameter | Info
 --- | --- | ---
 start()| | Starts an animation from the beginning
+start(int from, int to)|Startframe, Endframe | Plays an animation from frame `from` to `to` (Android)
 pause()|| Pause an animation
 resume()|| Resumes an animation from the current point
 stop()|| Stops an animation an resets it
 addEventListener(String event, Callback function)|Event name as string<br>Callback function| Adds events to the animation view
 setFile(String path)|File path as string|Sets the current animation, Files go into app/assets/ (Alloy)
+setText(String layer, String text)|Layer, Text| Sets the text in the layer `layer` to `text` (Android)
 
 ## Properties:
 Name | Parameter | Info
@@ -40,7 +42,7 @@ update| Fires during the animation
 <LottieView id="view_lottie" module="ti.animation" />
 ```
 
-```css
+```
 "#view_lottie" : {
 	file: "data.json",
 	assetFolder: "images/",
