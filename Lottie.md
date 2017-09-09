@@ -30,10 +30,10 @@ loop | boolean | loop the animation | iOS, Android |
 autoStart | boolean | automatically start the animation | iOS, Android |
 
 ## Events:
-Name |  Info | Platforms
---- |  --- | --- |
-complete | When the animation is done | iOS, Android |
-update | Fires during the animation | Android |
+Name |  Info | Properties | Platforms
+--- |  --- | --- | --- |
+complete | When the animation is done | Status:int, Loop:boolean | iOS, Android |
+update | Fires during the animation | Time:float, percentage:float, status:int (ANIMATION_START, ANIMATION_END, ANIMATION_CANCEL, ANIMATION_REPEAT, ANIMATION_RUNNING)  | Android |
 
 ## Alloy example
 ```xml
