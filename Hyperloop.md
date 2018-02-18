@@ -6,6 +6,7 @@ Lottie can be used in Hyperloop, too:
 
 * create a new Hyperloop project
 * place the `lottie-release.aar` into `app/platform/android/`
+* put an animation json in `app/assets/animation.json`
 
 ```javascript
 var LottieAnimationView = require('com.airbnb.lottie.LottieAnimationView');
