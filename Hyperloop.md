@@ -1,6 +1,8 @@
+# Lottie and Hyperloop
+
 Lottie can be used in Hyperloop, too:
 
-Android example:
+## Android example:
 
 * create a new Hyperloop project
 * place the `lottie-release.aar` into `app/platform/android/`
