@@ -5,7 +5,7 @@ Lottie can be used in Hyperloop, too:
 ## Android example:
 
 * create a new Hyperloop project
-* place the `lottie-release.aar` into `app/platform/android/` (get it from http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22lottie%22)
+* place the `lottie-release.aar` into `app/platform/android/` (get it from [maven.org](http://search.maven.org/#search%7Cga%7C1%7Ca%3A%22lottie%22))
 * put an animation json in `app/assets/animation.json`
 
 ```javascript
