@@ -45,6 +45,7 @@ update | Fires during the animation | Frame:int, status:int (ANIMATION_START, AN
 
 ## iOS Constants
 used in setValueDelegateForKeyPath.type
+
 Name |  Platforms
 --- |  --- |
 CALLBACK_COLOR_VALUE |  iOS |
