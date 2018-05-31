@@ -9,7 +9,13 @@ stop() | | Stops an animation an resets it | iOS, Android |
 addEventListener(String event, Callback function) | Event name as string<br>Callback function | Adds events to the animation view | iOS, Android |
 setFile(String path) | File path as string | Sets the current animation, Files go into app/assets/ (Alloy) | Android |
 setText(String layer, String text) | Layer, Text | Sets the text in the layer `layer` to `text` | Android |
-addViewToLayer(TiUiView view, String layer) | View, Layer | Adds a given Ti.UI.View instance to a layer with the given name | iOS |
+addViewToKeypathLayer(TiUiView view, String layer) | View, Layer | Adds a given Ti.UI.View instance to a layer with the given name | iOS |
+convertRectToKeypathLayer() | args | - | iOS |
+convertPointToKeypathLayer() | args | - | iOS |
+convertRectFromKeypathLayer() | args | - | iOS |
+convertPointFromKeypathLayer() | args | - | iOS |
+setValueDelegateForKeyPath() | args | - | iOS |
+
 
 ## Properties:
 Name | Parameter | Info | Platforms
@@ -19,21 +25,33 @@ loop | boolean | Get/set if the animation should loop | Android |
 speed | float | Get/set the speed of the animation | Android |
 duration | float | Get/set the duration of the animation | Android |
 isPlaying | boolean | Get the animation status | Android |
+cache() | boolean | - | iOS |
 
 creation (tss) only:
 
-Name | Parameter | Info | Platforms
+Name | Parameter | Info | Platforms 
 --- | --- | --- | --- |
 assetFolder|String|If your animation contains images put the folder inside the assetFolder (e.g. `images/` and put the image files inside `app/assets/images/`) | Android |
 file | String | JSON file. Files go into app/assets/ (Alloy) | iOS, Android |
 loop | boolean | loop the animation | iOS, Android |
 autoStart | boolean | automatically start the animation | iOS, Android |
 
+
 ## Events:
-Name |  Info | Properties | Platforms
+Name |  Info | Properties | Platforms 
 --- |  --- | --- | --- |
 complete | When the animation is done | Status:int, Loop:boolean | iOS, Android |
-update | Fires during the animation | Time:float, percentage:float, status:int (ANIMATION_START, ANIMATION_END, ANIMATION_CANCEL, ANIMATION_REPEAT, ANIMATION_RUNNING)  | Android |
+update | Fires during the animation | Frame:int, status:int (ANIMATION_START, ANIMATION_END, ANIMATION_CANCEL, ANIMATION_REPEAT, ANIMATION_RUNNING)  | Android |
+
+## iOS Constants
+used in setValueDelegateForKeyPath.type
+Name |  Platforms
+--- |  --- |
+CALLBACK_COLOR_VALUE |  iOS |
+CALLBACK_NUMBER_VALUE |  iOS |
+CALLBACK_POINT_VALUE |  iOS |
+CALLBACK_SIZE_VALUE |  iOS |
+CALLBACK_PATH_VALUE |  iOS |
 
 ## Alloy example
 ```xml
