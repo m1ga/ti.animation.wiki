@@ -56,7 +56,7 @@ CALLBACK_PATH_VALUE |  iOS |
 
 ## Alloy example
 ```xml
-<LottieView id='view_lottie' module='ti.animation' />
+<AnimationView id='view_lottie' module='ti.animation' />
 ```
 
 ```js
