@@ -15,7 +15,7 @@ var myTemplate = {
 		height: 200
 	},
 	childTemplates: [{
-		type: 'TiAnimation.LottieView',
+		type: 'TiAnimation.AnimationView',
 		bindId: 'ani',
 		properties: {
 			contentMode: 0,
